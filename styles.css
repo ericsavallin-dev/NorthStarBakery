@@ -252,3 +252,51 @@ footer p { margin: 0.25rem 0; }
     flex-basis: 58%;
   }
 }
+
+
+/* Touchstone 4 interactive features */
+.favorite-toggle {
+  display: inline-block;
+  margin: 0.25rem 0 0.75rem;
+  padding: 0.65rem 0.9rem;
+  border: 2px solid #6B3E26;
+  border-radius: 0.45rem;
+  background: #FFF8F0;
+  color: #6B3E26;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.favorite-toggle[aria-pressed="true"] {
+  background: #6B3E26;
+  color: #FFF8F0;
+}
+.favorite-toggle:focus-visible, button:focus-visible, a:focus-visible,
+input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid #D88C5A;
+  outline-offset: 2px;
+}
+.favorites-panel {
+  border: 2px solid #D88C5A;
+  border-radius: 0.75rem;
+  background: #FFF8F0;
+  padding: 1rem;
+  margin: 1rem 0 1.5rem;
+}
+.favorites-panel ul { padding-left: 1.4rem; }
+.field-error {
+  display: block;
+  color: #9B2C20;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-top: 0.25rem;
+}
+input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="true"] {
+  border: 2px solid #9B2C20;
+}
+.form-note { font-size: 0.92rem; }
+.form-success {
+  color: #245B35;
+  font-weight: 700;
+  margin-top: 1rem;
+}

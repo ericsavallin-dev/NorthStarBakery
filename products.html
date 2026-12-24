@@ -20,13 +20,21 @@
 </nav>
 </header>
 <main>
+<section class="favorites-panel" aria-live="polite">
+<h2>Your saved favorites</h2>
+<p id="favorites-empty">You have not saved any products yet. Select a favorite below to keep it handy.</p>
+<ul id="favorites-list"></ul>
+<p id="favorites-count">0 saved items</p>
+<a href="contact.html">Ask about a saved favorite or request a pickup</a>
+</section>
 
-<section><h2>Breads</h2><img src="assets/bakery-bread_c.png" alt="Freshly baked artisan bread with a golden crust"><p>Choose from daily loaves, hearty sandwich breads, and seasonal specialties. Typical prices range from $4 to $12 per loaf.</p></section>
-<section><h2>Pastries</h2><p>Our pastry case features morning favorites, including buttery pastries, muffins, and sweet treats. Typical prices range from $2 to $6 each.</p></section>
-<section><h2>Cakes and special orders</h2><p>Cakes for birthdays, family gatherings, and community celebrations generally start around $25. Final prices vary by size, flavor, and decoration. Contact us to discuss details.</p></section>
-<section><h2>Our signature loaf</h2><figure><img src="assets/bakery-signature-loaf_c.png" alt="North Star Bakery signature artisan loaf with a deeply browned crust"><figcaption>Our Signature Loaf: a bakery favorite, baked in small batches and best enjoyed fresh.</figcaption></figure><p>Availability varies by day. Use the pre-order form to ask about reserving a loaf for pickup.</p></section>
+<section class="product-card"><h2>Breads</h2><button type="button" class="favorite-toggle" data-product-id="artisan-bread" aria-pressed="false">♡ Save breads to favorites</button><img src="assets/bakery-bread_c.png" alt="Freshly baked artisan bread with a golden crust"><p>Choose from daily loaves, hearty sandwich breads, and seasonal specialties. Typical prices range from $4 to $12 per loaf.</p></section>
+<section class="product-card"><h2>Pastries</h2><button type="button" class="favorite-toggle" data-product-id="pastries" aria-pressed="false">♡ Save pastries to favorites</button><p>Our pastry case features morning favorites, including buttery pastries, muffins, and sweet treats. Typical prices range from $2 to $6 each.</p></section>
+<section class="product-card"><h2>Cakes and special orders</h2><button type="button" class="favorite-toggle" data-product-id="cakes" aria-pressed="false">♡ Save cakes to favorites</button><p>Cakes for birthdays, family gatherings, and community celebrations generally start around $25. Final prices vary by size, flavor, and decoration. Contact us to discuss details.</p></section>
+<section class="product-card"><h2>Our signature loaf</h2><button type="button" class="favorite-toggle" data-product-id="signature-loaf" aria-pressed="false">♡ Save Signature Loaf to favorites</button><figure><img src="assets/bakery-signature-loaf_c.png" alt="North Star Bakery signature artisan loaf with a deeply browned crust"><figcaption>Our Signature Loaf: a bakery favorite, baked in small batches and best enjoyed fresh.</figcaption></figure><p>Availability varies by day. Use the pre-order form to ask about reserving a loaf for pickup.</p></section>
 
 </main>
 <footer><p>North Star Bakery | 125 Main Street | (555) 010-2020</p><p>Fresh from our oven to your table.</p></footer>
+<script src="script.js" defer></script>
 </body>
 </html>
