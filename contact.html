@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact and Pre-Orders | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<img src="assets/bakery-logo_c.png" alt="North Star Bakery logo" width="180">
+<h1>Contact North Star Bakery</h1>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Our Products</a></li>
+<li><a href="about.html">Our Story</a></li>
+<li><a href="contact.html">Contact and Pre-Orders</a></li>
+</ul>
+</nav>
+</header>
+<main>
+
+<section><h2>Send an inquiry or pre-order request</h2><p>Use this form to ask a question or request an item for pickup. Submitting a request does not guarantee availability. Our team will contact you to confirm the details.</p>
+<form action="#" method="post">
+<fieldset><legend>Your contact information</legend>
+<p><label for="customer-name">Name (required)</label><input type="text" id="customer-name" name="customer-name" autocomplete="name" required></p>
+<p><label for="customer-email">Email address (required)</label><input type="email" id="customer-email" name="customer-email" autocomplete="email" required></p>
+</fieldset>
+<fieldset><legend>Your request</legend>
+<p><label for="pickup-date">Preferred pickup date</label><input type="date" id="pickup-date" name="pickup-date" required></p>
+<p><label for="request-type">Request type</label><select id="request-type" name="request-type" required><option value="">Choose a request type</option><option value="pre-order">Pre-order</option><option value="general-question">General question</option><option value="custom-cake">Custom cake inquiry</option></select></p>
+<p><label for="item-details">Item details (required)</label><textarea id="item-details" name="item-details" rows="5" cols="40" required></textarea></p>
+<p><label for="allergy-notes">Allergy notes (optional)</label><textarea id="allergy-notes" name="allergy-notes" rows="3" cols="40"></textarea></p>
+</fieldset><p><button type="submit">Send request</button></p></form></section>
+<section><h2>Location and hours</h2><p>125 Main Street. Monday through Friday, 7:00 a.m. to 5:00 p.m.; Saturday, 8:00 a.m. to 2:00 p.m.; closed Sunday.</p><p>Phone: (555) 010-2020</p></section>
+
+</main>
+<footer><p>North Star Bakery | 125 Main Street | (555) 010-2020</p><p>Fresh from our oven to your table.</p></footer>
+</body>
+</html>
